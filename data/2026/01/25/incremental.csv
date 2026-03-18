@@ -1,0 +1,3 @@
+id,name,email,operation,ingestion_timestamp
+2,Jane Doe,jane.doe@example.com,update,2026-01-25 10:00:00
+5,Michael Brown,michael@example.com,insert,2026-01-25 10:30:00

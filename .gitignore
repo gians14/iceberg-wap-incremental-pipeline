@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Marimo
+.ipynb_checkpoints/
+__marimo__/
+
+# Spark / Iceberg local catalog
+local_catalog/
+
+# Derby metastore lock files (if tracking local_catalog is desired, at least exclude these)
+*.lck
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+pytest-cache-files-*/
+htmlcov/
+.coverage
+
+# old
+*.old

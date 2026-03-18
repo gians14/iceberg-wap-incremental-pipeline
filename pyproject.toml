@@ -1,0 +1,36 @@
+[project]
+name = "iceberg-wap-incremental-pipeline"
+version = "0.1.0"
+description = "Apache Iceberg WAP (Write-Audit-Publish) pattern demonstration with PySpark"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyspark>=3.5.0,<4.0",
+    "pyiceberg>=0.6.0",
+    "pytz>=2024.1",
+]
+
+[dependency-groups]
+dev = [
+    "marimo>=0.17.0",
+    "jupyter>=1.0.0",
+    "ipykernel>=6.29.0",
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "pre-commit>=3.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[build-system]
+requires = ["setuptools >= 82.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.uv]
+python-preference = "only-system"
+package = true
